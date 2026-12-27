@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#19202d"/>
+  <circle cx="256" cy="256" r="176" fill="#fffdf7"/>
+  <path d="M130 160h252v68H130z" fill="#ef8e57"/>
+  <path d="M170 228h172v164H170z" fill="#56a66d"/>
+  <path d="M218 392V292h76v100" fill="#19202d"/>
+  <text x="256" y="150" text-anchor="middle" fill="#19202d" font-family="Arial,sans-serif" font-size="58" font-weight="800">DND</text>
+  <text x="256" y="442" text-anchor="middle" fill="#19202d" font-family="Arial,sans-serif" font-size="30" font-weight="800">GALLERIA</text>
+</svg>

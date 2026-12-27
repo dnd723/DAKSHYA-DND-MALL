@@ -1,0 +1,19 @@
+{
+  "name": "DND Dakshya Galleria Simulator",
+  "short_name": "DND Galleria",
+  "description": "A Bhubaneswar-inspired mall management simulator.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#eceae2",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

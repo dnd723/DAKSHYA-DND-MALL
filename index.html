@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2319202d'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='white'%3EDND%3C/text%3E%3C/svg%3E" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon.svg" />
+    <title>DND Dakshya Mall Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">DND</div>
+          <div>
+            <p class="eyebrow">Bhubaneswar · Galleria</p>
+            <h1>Mall Simulator</h1>
+          </div>
+        </div>
+
+        <div class="stats" aria-label="Mall statistics">
+          <div class="stat">
+            <span class="stat-icon cash">$</span>
+            <div>
+              <span>Cash</span>
+              <strong id="cash">₹12,500</strong>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon people">●</span>
+            <div>
+              <span>Visitors</span>
+              <strong id="visitors">24</strong>
+            </div>
+          </div>
+          <div class="stat">
+            <span class="stat-icon rating">★</span>
+            <div>
+              <span>Rating</span>
+              <strong id="rating">3.8</strong>
+            </div>
+          </div>
+        </div>
+
+        <button class="run-button" id="runButton" type="button" aria-label="Pause mall">■ Running</button>
+        <button class="icon-button" id="soundButton" type="button" aria-label="Toggle sound">♪</button>
+      </header>
+
+      <main class="game-layout">
+        <aside class="sidebar">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Build</p>
+              <h2>Shop Catalog</h2>
+            </div>
+          </div>
+
+          <div class="category-tabs" id="categoryTabs">
+            <button class="category-tab active" type="button" data-category="All">All 60</button>
+            <button class="category-tab" type="button" data-category="Fashion">Fashion</button>
+            <button class="category-tab" type="button" data-category="Beauty">Beauty</button>
+            <button class="category-tab" type="button" data-category="Food">Food</button>
+            <button class="category-tab" type="button" data-category="Fun">Fun</button>
+          </div>
+
+          <div class="catalog" id="catalog"></div>
+
+          <div class="tip-card">
+            <span>Tip</span>
+            <p>Mix fashion, beauty, food and arcade stores to attract more families.</p>
+          </div>
+        </aside>
+
+        <section class="mall-stage" aria-label="Mall floor">
+          <div class="stage-toolbar">
+            <div>
+              <p class="eyebrow">Level 1 · Odisha</p>
+              <h2>Dakshya Galleria</h2>
+            </div>
+            <div class="day-controls">
+              <span class="day-pill" id="dayLabel">Day 1</span>
+              <button class="collect-button" id="collectIncome" type="button">Collect ₹0</button>
+              <button class="primary-button" id="nextDay" type="button">Next Day <span>→</span></button>
+            </div>
+          </div>
+
+          <div class="mall-map" id="mallMap">
+            <div class="entrance">
+              <span>MAIN ENTRANCE</span>
+            </div>
+            <div class="seating-area" aria-label="Mall seating area">
+              <div class="bench"><span></span><span></span><span></span></div>
+            </div>
+            <div class="floor-plan" id="floorPlan"></div>
+          </div>
+
+          <div class="event-bar" id="eventBar">
+            <div class="event-icon">✦</div>
+            <div>
+              <strong>Grand Opening</strong>
+              <span>Welcome shoppers to your new mall!</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <template id="shopTemplate">
+      <article class="shop-card">
+        <div class="shop-visual"></div>
+        <div class="shop-card-info">
+          <strong></strong>
+          <span></span>
+          <b></b>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
